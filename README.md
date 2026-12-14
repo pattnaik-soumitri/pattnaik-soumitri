@@ -15,4 +15,4 @@ Software engineer (12+ years) building full-stack web apps, distributed backend 
 ### Highlights
 
 - **Product & Platform Engineering:** End-to-end web, mobile, and backend systems shipped across SaaS, BaaS, and custom business platforms.
-- **Developer & TUI Utilities:** Cross-platform tools and terminal apps focused on speed, low overhead, and practical workflows (including `DevKube` and `blip`).
+- **Developer & TUI Utilities:** Cross-platform tools and terminal apps focused on speed, low overhead, and practical workflows (including `DevKube`, `pivolt`, `blip`).
